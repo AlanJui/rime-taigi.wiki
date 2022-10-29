@@ -6,6 +6,6 @@ Welcome to the rime-taigi wiki!
 
 # 3. 操作 rime-taigi 輸入法；
 
-# 4. 客製自訂所需：字庫／辭彙庫。
+# 4. 自訂字庫／辭彙庫。
 
 # 操作異常診斷及問題排除
