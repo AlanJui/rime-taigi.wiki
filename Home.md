@@ -1,4 +1,4 @@
-Welcome to the rime-taigi wiki!
+【目錄】：
 
 # 1. 安裝 RIME 輸入法作業平台；
 
