@@ -9,11 +9,11 @@
       "Home.md"
     ],
     "order": [
-      "Page1.md",
-      "Page2.md",
-      "Page3.md",
-      "Page4.md",
-      "Page5.md"
+      "安裝-RIME-輸入法作業平台.md",
+      "安裝-rime-taigi-輸入法.md",
+      "輸入法操作指引.md",
+      "自訂字庫／辭彙庫.md",
+      "異常診斷及排除.md"
     ]
   },
   "separator": ":-",
