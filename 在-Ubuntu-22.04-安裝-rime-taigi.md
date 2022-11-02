@@ -35,29 +35,21 @@ $ curl -fsSL https://git.io/rime-install | bash
 
 （2）設定「東風破」執行環境
 
-1.
-
-設定 rime-install 執行檔，存在於目錄： /usr/local/bin/ 路徑中。
+1. 設定 rime-install 執行檔，存在於目錄： /usr/local/bin/ 路徑中。
 
     $ sudo ln -nfs ~/.config/ibus/rime/plum/rime-install /usr/local/bin
 
-2. 
-
-設定 rime_dir 環境變數：指定 Rime 安裝目錄存在處。
+2. 設定 rime_dir 環境變數：指定 Rime 安裝目錄存在處。
 
     vim ~/.bashrc
 
-3.
-
-在指令介面（Command Shell）設定檔：.bashrc ，加入如下之設定：
+3. 在指令介面（Command Shell）設定檔 **.bashrc** ，加入如下之設定：
 
     ...
     export rime_dir="$HOME/.config/ibus/rime"
 
 
-4.
-
-重啟指令介面（Command Shell）：
+4. 重啟指令介面（Command Shell）：
 
     $ source ~/.bashrc
 
